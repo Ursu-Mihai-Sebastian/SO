@@ -17,9 +17,13 @@ Recipe detail view with image, ingredients, and instructions
 ## Project Structure:
 
 Core_proiect/ — rm.py (RecipeManager/DB ops), nc.py (NutritionCalculator), ai_classifier.py
+
 API_proiect/ — r_fetcher.py (TheMealDB fetcher + translator)
+
 UI_proiect/ — ss.py (SearchScreen), rd.py (RecipeDetailsWindow)
+
 BD_proiect/ — db_connect.py, script.sql
+
 Utile/ — config.py, errors.py
 
 ## Setup & Installation
