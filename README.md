@@ -29,9 +29,13 @@ Utile/ — config.py, errors.py
 ## Setup & Installation
 
 Clone the repo
+
 Install dependencies: pip install -r requirements.txt
+
 Set up MySQL — run script.sql to create the database and table
+
 Configure credentials — in config.py, set your MySQL password and API Ninja key
+
 Run: python main.py
 
 ## How the AI Classifier Works
@@ -41,7 +45,9 @@ The classifier is trained on a small labeled dataset of ingredient strings mappe
 ## Known Limitations
 
 Calorie and protein data locked behind API Ninjas free tier
+
 AI training set is small (~25 examples) — accuracy improves with more data
+
 No user accounts; favourites are local to one machine's DB
 
 
